@@ -1,0 +1,6 @@
+{
+  "name": "REHAN AVIATOR",
+  "description": "A premium, fully customized Aviator-style crash game with 18+ verification, dynamic flight simulation, betting system, admin panel, and live leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
